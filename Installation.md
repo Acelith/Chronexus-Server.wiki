@@ -3,7 +3,7 @@
 You need Docker with Compose and a domain name pointing at the machine.
 
 ```sh
-git clone https://git.moix.me/acelith/Chronexus-Server.git && cd Chronexus-Server
+git clone https://github.com/Acelith/Chronexus-Server.git && cd Chronexus-Server
 cp .env.example .env            # set CHRONEXUS_DOMAIN=sync.your-domain.example
 ```
 
@@ -38,7 +38,7 @@ Examples are in `docs/INSTALLATION.md`.
 | `CHRONEXUS_HTTP_PORT` / `CHRONEXUS_HTTPS_PORT` | `80` / `443` | Bundled proxy ports |
 | `CHRONEXUS_NETWORK_SUBNET`, `…_GATEWAY`, `CHRONEXUS_PROXY_IP`, `CHRONEXUS_NETWORK_DYNAMIC_RANGE` | `172.30.253.0/24`… | Change together if the subnet is taken |
 | `CHRONEXUS_TRUSTED_PROXIES` | gateway and bundled proxy | Never `0.0.0.0/0` |
-| `CHRONEXUS_IMAGE` | built locally | Use the published image, e.g. `git.moix.me/acelith/chronexus-server:0.1.1`, then `docker compose pull` |
+| `CHRONEXUS_IMAGE` | built locally | Build locally; choose a prebuilt image only after its publication and digest have been verified |
 
 ## First account
 
